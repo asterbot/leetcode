@@ -46,3 +46,7 @@ Problems: https://neetcode.io/roadmap
 - [x] [Search in Rotated Sorted Array](neetcode-150/3_binary_search/33.search-in-rotated-sorted-array.cpp) ([problem](https://leetcode.com/problems/search-in-rotated-sorted-array/))
 - [x] [Time Based Key-Value Store](neetcode-150/3_binary_search/981.time-based-key-value-store.cpp) ([problem](https://leetcode.com/problems/time-based-key-value-store/))
 - [x] [Median of Two Sorted Arrays](neetcode-150/3_binary_search/4.median-of-two-sorted-arrays.cpp) ([problem](https://leetcode.com/problems/median-of-two-sorted-arrays/))
+
+### Sliding Window
+
+- [x] [Best Time to Buy and Sell Stock](neetcode-150/4_sliding_window/121.best-time-to-buy-and-sell-stock.cpp) ([problem](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/))
