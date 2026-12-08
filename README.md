@@ -45,3 +45,4 @@ Problems: https://neetcode.io/roadmap
 - [x] [Find Minimum in Rotated Sorted Array](neetcode-150/3_binary_search/153.find-minimum-in-rotated-sorted-array.cpp) ([problem](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/))
 - [x] [Search in Rotated Sorted Array](neetcode-150/3_binary_search/33.search-in-rotated-sorted-array.cpp) ([problem](https://leetcode.com/problems/search-in-rotated-sorted-array/))
 - [x] [Time Based Key-Value Store](neetcode-150/3_binary_search/981.time-based-key-value-store.cpp) ([problem](https://leetcode.com/problems/time-based-key-value-store/))
+- [x] [Median of Two Sorted Arrays](neetcode-150/3_binary_search/4.median-of-two-sorted-arrays.cpp) ([problem](https://leetcode.com/problems/median-of-two-sorted-arrays/))
