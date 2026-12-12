@@ -50,3 +50,4 @@ Problems: https://neetcode.io/roadmap
 ### Sliding Window
 
 - [x] [Best Time to Buy and Sell Stock](neetcode-150/4_sliding_window/121.best-time-to-buy-and-sell-stock.cpp) ([problem](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/))
+- [x] [Longest Substring Without Repeating Characters](neetcode-150/4_sliding_window/3.longest-substring-without-repeating-characters.cpp) ([problem](https://leetcode.com/problems/longest-substring-without-repeating-characters/))
